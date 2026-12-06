@@ -53,6 +53,9 @@ KEYS = [
     (6, "Variety next wallpaper", "variety -n", "<Super><Alt>n"),
     (6, "Variety previous wallpaper", "variety -p", "<Super><Alt>p"),
     (6, "Variety favorite wallpaper", "variety -f", "<Super><Alt>f"),
+    # alt + n / alt + p as on ohmychadwm; alt + f (File menu) and alt + t (Tools) stay free for the apps
+    (6, "Variety next wallpaper", "variety -n", "<Alt>n"),
+    (6, "Variety previous wallpaper", "variety -p", "<Alt>p"),
     (8, "Lock screen", LOCK, "<Super><Primary>l"),
     (8, "Logout menu", "archlinux-logout", "<Super>x"),
     (8, "Show keybindings", "kiro-keybindings", "<Super><Primary>s"),
