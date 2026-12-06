@@ -1,0 +1,50 @@
+#!/bin/sh
+#####################################################################
+# Author    : Erik Dubois
+# Website   : https://kiroproject.be
+#####################################################################
+#   DO NOT JUST RUN THIS. EXAMINE AND JUDGE. RUN AT YOUR OWN RISK.
+#
+# Purpose: runs once in a MATE session (started from /etc/xdg/autostart).
+#   When mate-settings-daemon is up, it re-applies the keyboard layout X
+#   already reports (setxkbmap without arguments), then writes every MATE
+#   custom shortcut (/org/mate/desktop/keybindings/) back with its own value
+#   so mate-settings-daemon grabs the keys again. A shortcut that is still
+#   the system default is reset right after: nothing is stored for the user.
+# Why: at login X's key map is the QWERTY one while its layout setting says
+#   "be" (riker, 2026-12-06: keycode 24 = q, 38 = a until the first key press
+#   on the real keyboard). mate-settings-daemon grabs the custom shortcuts
+#   then and never again, so on a Belgian or French keyboard the letters
+#   that sit elsewhere than on QWERTY (a, q, z, w, m) did nothing:
+#   super+ctrl+a, ctrl+alt+a, ctrl+alt+z, ctrl+alt+m, super+shift+m.
+#####################################################################
+
+command -v dconf >/dev/null 2>&1 || exit 0
+
+regrab() {
+    dir=/org/mate/desktop/keybindings/
+    for sub in $(dconf list "$dir" 2>/dev/null); do
+        key="${dir}${sub}binding"
+        value="$(dconf read "$key" 2>/dev/null)"
+        [ -n "$value" ] || continue
+        if [ "$value" = "$(dconf read -d "$key" 2>/dev/null)" ]; then
+            dconf write "$key" "$value" 2>/dev/null && dconf reset "$key" 2>/dev/null
+        else
+            dconf write "$key" "$value" 2>/dev/null
+        fi
+    done
+}
+
+# mate-settings-daemon grabs the shortcuts once it runs; wait for it (at most 60 s) and give it a moment
+i=0
+until pgrep -u "$(id -u)" -x mate-settings-d >/dev/null 2>&1 || pgrep -u "$(id -u)" -f mate-settings-daemon >/dev/null 2>&1; do
+    i=$((i + 1))
+    [ "$i" -ge 60 ] && exit 0
+    sleep 1
+done
+sleep 3
+
+command -v setxkbmap >/dev/null 2>&1 && setxkbmap 2>/dev/null
+sleep 1
+regrab
+exit 0

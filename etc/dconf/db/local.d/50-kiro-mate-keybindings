@@ -1,0 +1,223 @@
+# kiro-mate-keybindings: Kiro keys as MATE custom shortcuts (system defaults).
+# Generated from one list with keybindings.txt; mate-settings-daemon reads every folder under
+# /org/mate/desktop/keybindings/. A shortcut the user changes in Keyboard Shortcuts wins over these.
+
+[org/mate/desktop/keybindings/kiro-01]
+name='Kiro: Terminal'
+action='alacritty'
+binding='<Mod4>Return'
+
+[org/mate/desktop/keybindings/kiro-02]
+name='Kiro: Terminal'
+action='alacritty'
+binding='<Mod4>t'
+
+[org/mate/desktop/keybindings/kiro-03]
+name='Kiro: Terminal'
+action='alacritty'
+binding='<Primary><Alt>Return'
+
+[org/mate/desktop/keybindings/kiro-04]
+name='Kiro: File manager'
+action='thunar'
+binding='<Mod4><Shift>Return'
+
+[org/mate/desktop/keybindings/kiro-05]
+name='Kiro: File manager'
+action='thunar'
+binding='<Mod4><Shift>f'
+
+[org/mate/desktop/keybindings/kiro-06]
+name='Kiro: File manager'
+action='thunar'
+binding='<Mod4>F8'
+
+[org/mate/desktop/keybindings/kiro-07]
+name='Kiro: Browser (Vivaldi)'
+action='vivaldi-stable'
+binding='<Mod4><Shift>b'
+
+[org/mate/desktop/keybindings/kiro-08]
+name='Kiro: Editor (VS Code)'
+action='code'
+binding='<Mod4><Shift>n'
+
+[org/mate/desktop/keybindings/kiro-09]
+name='Kiro: Editor (VS Code)'
+action='code'
+binding='<Mod4>e'
+
+[org/mate/desktop/keybindings/kiro-10]
+name='Kiro: Browser (Vivaldi)'
+action='vivaldi-stable'
+binding='<Mod4>F1'
+
+[org/mate/desktop/keybindings/kiro-11]
+name='Kiro: Editor (VS Code)'
+action='code'
+binding='<Mod4>F2'
+
+[org/mate/desktop/keybindings/kiro-12]
+name='Kiro: Spotify'
+action='spotify'
+binding='<Mod4><Shift>m'
+
+[org/mate/desktop/keybindings/kiro-13]
+name='Kiro: Spotify'
+action='spotify'
+binding='<Mod4>F10'
+
+[org/mate/desktop/keybindings/kiro-14]
+name='Kiro: Inkscape'
+action='inkscape'
+binding='<Mod4>F3'
+
+[org/mate/desktop/keybindings/kiro-15]
+name='Kiro: GIMP'
+action='gimp'
+binding='<Mod4>F4'
+
+[org/mate/desktop/keybindings/kiro-16]
+name='Kiro: Meld'
+action='meld'
+binding='<Mod4>F5'
+
+[org/mate/desktop/keybindings/kiro-17]
+name='Kiro: VLC'
+action='vlc'
+binding='<Mod4>F6'
+
+[org/mate/desktop/keybindings/kiro-18]
+name='Kiro: VirtualBox'
+action='virtualbox'
+binding='<Mod4>F7'
+
+[org/mate/desktop/keybindings/kiro-19]
+name='Kiro: Virt-manager'
+action='virt-manager'
+binding='<Mod4>F9'
+
+[org/mate/desktop/keybindings/kiro-20]
+name='Kiro: Vivaldi'
+action='vivaldi-stable'
+binding='<Primary><Alt>v'
+
+[org/mate/desktop/keybindings/kiro-21]
+name='Kiro: Firefox'
+action='firefox'
+binding='<Primary><Alt>f'
+
+[org/mate/desktop/keybindings/kiro-22]
+name='Kiro: Brave'
+action='brave --password-store=basic'
+binding='<Primary><Alt>b'
+
+[org/mate/desktop/keybindings/kiro-23]
+name='Kiro: Chromium'
+action='chromium -no-default-browser-check'
+binding='<Primary><Alt>c'
+
+[org/mate/desktop/keybindings/kiro-24]
+name='Kiro: Chromium'
+action='chromium -no-default-browser-check'
+binding='<Primary><Alt>g'
+
+[org/mate/desktop/keybindings/kiro-25]
+name='Kiro: Opera'
+action='opera'
+binding='<Primary><Alt>o'
+
+[org/mate/desktop/keybindings/kiro-26]
+name='Kiro: btop (system monitor)'
+action='alacritty -e btop'
+binding='<Primary><Alt>End'
+
+[org/mate/desktop/keybindings/kiro-27]
+name='Kiro: Task manager'
+action='xfce4-taskmanager'
+binding='<Primary><Shift>Escape'
+
+[org/mate/desktop/keybindings/kiro-28]
+name='Kiro: ArchLinux Tweak Tool'
+action='archlinux-tweak-tool'
+binding='<Primary><Alt>e'
+
+[org/mate/desktop/keybindings/kiro-29]
+name='Kiro: Alacritty Tweak Tool'
+action='alacritty-tweak-tool'
+binding='<Primary><Alt>a'
+
+[org/mate/desktop/keybindings/kiro-30]
+name='Kiro: Fish Tweak Tool'
+action='fish-tweak-tool'
+binding='<Primary><Alt>s'
+
+[org/mate/desktop/keybindings/kiro-31]
+name='Kiro: Fastfetch Tweak Tool'
+action='fastfetch-tweak-tool'
+binding='<Primary><Alt>z'
+
+[org/mate/desktop/keybindings/kiro-32]
+name='Kiro: Pamac'
+action='pamac-manager'
+binding='<Primary><Alt>p'
+
+[org/mate/desktop/keybindings/kiro-33]
+name='Kiro: Kiro ISO Builder'
+action='kiro-iso-builder'
+binding='<Primary><Alt>i'
+
+[org/mate/desktop/keybindings/kiro-34]
+name='Kiro: Mintstick (ISO writer)'
+action='mintstick -m iso'
+binding='<Primary><Alt>m'
+
+[org/mate/desktop/keybindings/kiro-35]
+name='Kiro: AI agent (claude)'
+action='alacritty -e claude'
+binding='<Mod4><Primary><Shift>a'
+
+[org/mate/desktop/keybindings/kiro-36]
+name='Kiro: Pavucontrol'
+action='pavucontrol'
+binding='<Primary><Alt>u'
+
+[org/mate/desktop/keybindings/kiro-37]
+name='Kiro: Pavucontrol'
+action='pavucontrol'
+binding='<Mod4><Primary>a'
+
+[org/mate/desktop/keybindings/kiro-38]
+name='Kiro: Variety next wallpaper'
+action='variety -n'
+binding='<Mod4><Alt>n'
+
+[org/mate/desktop/keybindings/kiro-39]
+name='Kiro: Variety previous wallpaper'
+action='variety -p'
+binding='<Mod4><Alt>p'
+
+[org/mate/desktop/keybindings/kiro-40]
+name='Kiro: Variety favorite wallpaper'
+action='variety -f'
+binding='<Mod4><Alt>f'
+
+[org/mate/desktop/keybindings/kiro-41]
+name='Kiro: Lock screen'
+action='mate-screensaver-command -l'
+binding='<Mod4><Primary>l'
+
+[org/mate/desktop/keybindings/kiro-42]
+name='Kiro: Logout menu'
+action='archlinux-logout'
+binding='<Mod4>x'
+
+[org/mate/desktop/keybindings/kiro-43]
+name='Kiro: Show keybindings'
+action='kiro-keybindings'
+binding='<Mod4><Primary>s'
+
+[org/mate/desktop/keybindings/kiro-44]
+name='Kiro: Show keybindings'
+action='kiro-keybindings'
+binding='<Mod4>k'

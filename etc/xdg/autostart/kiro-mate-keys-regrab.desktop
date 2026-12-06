@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro MATE keys
+Comment=Grabs the keyboard shortcuts again once the keyboard layout is set
+Exec=/usr/bin/kiro-mate-keys-regrab
+OnlyShowIn=MATE;
+NoDisplay=true
+X-MATE-Autostart-Phase=Application
