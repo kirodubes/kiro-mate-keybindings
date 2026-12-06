@@ -7,12 +7,12 @@ is the master), added where MATE leaves them free.
 
 | Path | What |
 |---|---|
-| `/etc/dconf/db/local.d/50-kiro-mate-keybindings` | 44 MATE custom shortcuts as system defaults |
+| `/etc/dconf/db/local.d/50-kiro-mate-keybindings` | 47 MATE custom shortcuts as system defaults (incl. super + q / super + shift + q to close a window) |
 | `/usr/bin/kiro-mate-keys-regrab` + `/etc/xdg/autostart/kiro-mate-keys-regrab.desktop` | makes the keys work on AZERTY keyboards (see below) |
 | `/etc/skel/.config/mate/keybindings.txt` | the key sheet for new users |
 | `/usr/share/kiro-mate-keybindings/keybindings.txt` | the same sheet, for users who already exist |
 
-Highlights: `super + Return` terminal, `super + shift + f` file manager, `ctrl + alt + v/f/b/c/o` browsers,
+Highlights: `super + Return` / `ctrl + alt + t` terminal (alacritty), `super + q` close window, `super + shift + f` file manager, `ctrl + alt + v/f/b/c/o` browsers,
 `ctrl + alt + e` ArchLinux Tweak Tool, `super + alt + n` next wallpaper, `super + ctrl + l` lock, `super + x` logout
 menu, `super + ctrl + s` / `super + k` the key sheet. The full list is in
 [keybindings.txt](usr/share/kiro-mate-keybindings/keybindings.txt).

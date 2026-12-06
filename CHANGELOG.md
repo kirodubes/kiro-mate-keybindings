@@ -5,6 +5,8 @@ All notable changes to **kiro-mate-keybindings** are documented here. Dates are 
 ## 2026.12.06
 
 ### What Changed
+- **ctrl + alt + t opens alacritty** (MATE has no terminal key).
+- **super + q and super + shift + q close the window** (as on the Kiro tiling window managers); alt + F4 stays.
 - Initial package: the Kiro keys for MATE. 44 custom shortcuts from the ohmychadwm master set where MATE leaves the
   key free: terminal, file manager, browsers, editors, tweak tools, pavucontrol, wallpaper keys, lock, logout menu,
   key sheet. MATE's own keys stay; ctrl + alt + d (OBS elsewhere) and ctrl + alt + l (logout settings elsewhere)
@@ -13,6 +15,9 @@ All notable changes to **kiro-mate-keybindings** are documented here. Dates are 
   custom shortcuts again once per login.
 
 ### Technical Details
+- marco takes a single close key, so super + q / super + shift + q are custom shortcuts that send alt + F4 to the
+  active window: `sh -c "sleep 0.3; xdotool key --clearmodifiers alt+F4"`. Without the pause MATE's own grab of
+  super + q was still active and marco never saw the alt + F4 (tested). New dependency: xdotool.
 - Custom shortcuts live on relocatable paths under `/org/mate/desktop/keybindings/` (`name`, `action`, `binding`),
   which mate-settings-daemon lists itself, so system dconf defaults in `/etc/dconf/db/local.d/` are enough; a user's
   own change wins. Super is written `<Mod4>`, as MATE does.

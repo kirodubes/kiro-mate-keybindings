@@ -5,11 +5,13 @@ Run from the repo root: python3 generate-keys.py
 import sys
 
 LOCK = "mate-screensaver-command -l"
+CLOSE = 'sh -c "sleep 0.3; xdotool key --clearmodifiers alt+F4"'
 # section, label, command, binding
 KEYS = [
     (1, "Terminal", "alacritty", "<Super>Return"),
     (1, "Terminal", "alacritty", "<Super>t"),
     (1, "Terminal", "alacritty", "<Primary><Alt>Return"),
+    (1, "Terminal", "alacritty", "<Primary><Alt>t"),
     (1, "File manager", "thunar", "<Super><Shift>Return"),
     (1, "File manager", "thunar", "<Super><Shift>f"),
     (1, "File manager", "thunar", "<Super>F8"),
@@ -42,6 +44,10 @@ KEYS = [
     (1, "Kiro ISO Builder", "kiro-iso-builder", "<Primary><Alt>i"),
     (1, "Mintstick (ISO writer)", "mintstick -m iso", "<Primary><Alt>m"),
     (1, "AI agent (claude)", "alacritty -e claude", "<Super><Primary><Shift>a"),
+    # marco takes one close key (alt + F4): super + q sends it to the active window. The pause lets MATE's own
+    # grab of super + q end first, else marco never sees the alt + F4 (tested on a Belgian-layout box)
+    (2, "Close window", CLOSE, "<Super>q"),
+    (2, "Close window", CLOSE, "<Super><Shift>q"),
     (6, "Pavucontrol", "pavucontrol", "<Primary><Alt>u"),
     (6, "Pavucontrol", "pavucontrol", "<Super><Primary>a"),
     (6, "Variety next wallpaper", "variety -n", "<Super><Alt>n"),
@@ -53,7 +59,8 @@ KEYS = [
     (8, "Show keybindings", "kiro-keybindings", "<Super>k"),
 ]
 BASE = "/org/mate/desktop/keybindings/"
-SECTIONS = {1: "1. Applications & Launchers", 6: "6. Multimedia & Hardware", 8: "8. System & Session"}
+SECTIONS = {1: "1. Applications & Launchers", 2: "2. Window Management", 6: "6. Multimedia & Hardware",
+            8: "8. System & Session"}
 
 
 def human(b):

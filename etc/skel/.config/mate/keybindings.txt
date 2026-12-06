@@ -10,6 +10,7 @@
   super + Return            Terminal
   super + t                 Terminal
   ctrl + alt + Return       Terminal
+  ctrl + alt + t            Terminal
   super + shift + Return    File manager
   super + shift + f         File manager
   super + F8                File manager
@@ -42,6 +43,10 @@
   ctrl + alt + i            Kiro ISO Builder
   ctrl + alt + m            Mintstick (ISO writer)
   super + ctrl + shift + a  AI agent (claude)
+
+── 2. Window Management ─────────────────────────────────────────────────────
+  super + q                 Close window
+  super + shift + q         Close window
 
 ── 6. Multimedia & Hardware ─────────────────────────────────────────────────
   ctrl + alt + u            Pavucontrol
