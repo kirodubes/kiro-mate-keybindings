@@ -183,76 +183,161 @@ action='alacritty -e claude'
 binding='<Mod4><Primary><Shift>a'
 
 [org/mate/desktop/keybindings/kiro-37]
+name='Kiro: Terminal'
+action='alacritty'
+binding='<Mod4>KP_Enter'
+
+[org/mate/desktop/keybindings/kiro-38]
+name='Kiro: File manager'
+action='thunar'
+binding='<Mod4><Shift>KP_Enter'
+
+[org/mate/desktop/keybindings/kiro-39]
+name='Kiro: Terminal'
+action='alacritty'
+binding='F12'
+
+[org/mate/desktop/keybindings/kiro-40]
+name='Kiro: Alacritty Tweak Tool'
+action='alacritty-tweak-tool'
+binding='<Primary><Alt>q'
+
+[org/mate/desktop/keybindings/kiro-41]
+name='Kiro: Fastfetch Tweak Tool'
+action='fastfetch-tweak-tool'
+binding='<Primary><Alt>w'
+
+[org/mate/desktop/keybindings/kiro-42]
+name='Kiro: Mintstick (ISO writer)'
+action='mintstick -m iso'
+binding='<Primary><Alt>comma'
+
+[org/mate/desktop/keybindings/kiro-43]
+name='Kiro: Kill a window (xkill)'
+action='xkill'
+binding='<Mod4><Shift>Escape'
+
+[org/mate/desktop/keybindings/kiro-44]
+name='Kiro: Screenshot (xfce4-screenshooter)'
+action='xfce4-screenshooter'
+binding='<Primary>Print'
+
+[org/mate/desktop/keybindings/kiro-45]
+name='Kiro: Screenshot (gnome-screenshot)'
+action='gnome-screenshot -i'
+binding='<Primary><Shift>Print'
+
+[org/mate/desktop/keybindings/kiro-46]
+name='Kiro: Screenshot (flameshot)'
+action='flameshot gui'
+binding='<Mod4><Primary>Print'
+
+[org/mate/desktop/keybindings/kiro-47]
 name='Kiro: Close window'
 action='sh -c "sleep 0.3; xdotool key --clearmodifiers alt+F4"'
 binding='<Mod4>q'
 
-[org/mate/desktop/keybindings/kiro-38]
+[org/mate/desktop/keybindings/kiro-48]
 name='Kiro: Close window'
 action='sh -c "sleep 0.3; xdotool key --clearmodifiers alt+F4"'
 binding='<Mod4><Shift>q'
 
-[org/mate/desktop/keybindings/kiro-39]
+[org/mate/desktop/keybindings/kiro-49]
 name='Kiro: Pavucontrol'
 action='pavucontrol'
 binding='<Primary><Alt>u'
 
-[org/mate/desktop/keybindings/kiro-40]
+[org/mate/desktop/keybindings/kiro-50]
 name='Kiro: Pavucontrol'
 action='pavucontrol'
 binding='<Mod4><Primary>a'
 
-[org/mate/desktop/keybindings/kiro-41]
+[org/mate/desktop/keybindings/kiro-51]
 name='Kiro: Variety next wallpaper'
 action='variety -n'
 binding='<Mod4><Alt>n'
 
-[org/mate/desktop/keybindings/kiro-42]
+[org/mate/desktop/keybindings/kiro-52]
 name='Kiro: Variety previous wallpaper'
 action='variety -p'
 binding='<Mod4><Alt>p'
 
-[org/mate/desktop/keybindings/kiro-43]
+[org/mate/desktop/keybindings/kiro-53]
 name='Kiro: Variety favorite wallpaper'
 action='variety -f'
 binding='<Mod4><Alt>f'
 
-[org/mate/desktop/keybindings/kiro-44]
+[org/mate/desktop/keybindings/kiro-54]
 name='Kiro: Variety next wallpaper'
 action='variety -n'
 binding='<Alt>n'
 
-[org/mate/desktop/keybindings/kiro-45]
+[org/mate/desktop/keybindings/kiro-55]
 name='Kiro: Variety previous wallpaper'
 action='variety -p'
 binding='<Alt>p'
 
-[org/mate/desktop/keybindings/kiro-46]
+[org/mate/desktop/keybindings/kiro-56]
 name='Kiro: Variety favorite wallpaper'
 action='variety -f'
 binding='<Alt>f'
 
-[org/mate/desktop/keybindings/kiro-47]
+[org/mate/desktop/keybindings/kiro-57]
 name='Kiro: Variety trash wallpaper'
 action='variety -t'
 binding='<Alt>t'
 
-[org/mate/desktop/keybindings/kiro-48]
+[org/mate/desktop/keybindings/kiro-58]
+name='Kiro: Pavucontrol'
+action='pavucontrol'
+binding='<Mod4>v'
+
+[org/mate/desktop/keybindings/kiro-59]
+name='Kiro: Variety previous wallpaper'
+action='variety -p'
+binding='<Alt>Left'
+
+[org/mate/desktop/keybindings/kiro-60]
+name='Kiro: Variety next wallpaper'
+action='variety -n'
+binding='<Alt>Right'
+
+[org/mate/desktop/keybindings/kiro-61]
+name='Kiro: Variety pause / resume'
+action='variety --toggle-pause'
+binding='<Alt>Up'
+
+[org/mate/desktop/keybindings/kiro-62]
+name='Kiro: Variety resume'
+action='variety --resume'
+binding='<Alt>Down'
+
+[org/mate/desktop/keybindings/kiro-63]
+name='Kiro: Variety wallpaper selector'
+action='variety --selector'
+binding='<Mod4><Primary>space'
+
+[org/mate/desktop/keybindings/kiro-64]
 name='Kiro: Lock screen'
 action='mate-screensaver-command -l'
 binding='<Mod4><Primary>l'
 
-[org/mate/desktop/keybindings/kiro-49]
+[org/mate/desktop/keybindings/kiro-65]
 name='Kiro: Logout menu'
 action='archlinux-logout'
 binding='<Mod4>x'
 
-[org/mate/desktop/keybindings/kiro-50]
+[org/mate/desktop/keybindings/kiro-66]
+name='Kiro: Logout menu'
+action='archlinux-logout'
+binding='<Primary><Alt>k'
+
+[org/mate/desktop/keybindings/kiro-67]
 name='Kiro: Show keybindings'
 action='kiro-keybindings'
 binding='<Mod4><Primary>s'
 
-[org/mate/desktop/keybindings/kiro-51]
+[org/mate/desktop/keybindings/kiro-68]
 name='Kiro: Show keybindings'
 action='kiro-keybindings'
 binding='<Mod4>k'

@@ -7,6 +7,14 @@ All notable changes to **kiro-mate-keybindings** are documented here. Dates are 
 ### What Changed
 - **alt + f / alt + t: favourite / trash wallpaper**, as on ohmychadwm (Erik). Before, alt + f and alt + t were
   left unbound for app File/Tools menus. That was Claude's own call, never Erik's, and ohmychadwm and XFCE bind both.
+- **The rest of ohmychadwm's keys where the desktop leaves them free** (Erik): super + KP_Enter terminal, super +
+  shift + KP_Enter file manager, F12 terminal, ctrl + alt + q / w / comma (second keys for Alacritty Tweak Tool,
+  Fastfetch Tweak Tool, Mintstick), ctrl + alt + k logout menu, super + ctrl + Print flameshot, alt + Left / Right
+  previous / next wallpaper, alt + Up / Down pause / resume Variety, super + ctrl + space Variety selector, super +
+  shift + Escape xkill, ctrl + Print xfce4-screenshooter, ctrl + shift + Print gnome-screenshot, super + v
+  pavucontrol. MATE uses none of them.
+  Not taken over: the pywal (alt + shift) keys and kiro-powermenu (Erik). Checked against the desktop's own schemas
+  (Arch package defaults).
 
 ### Technical Details
 - Two rows added to `generate-keys.py` after alt + n / alt + p; dconf file and both keybindings.txt regenerated.

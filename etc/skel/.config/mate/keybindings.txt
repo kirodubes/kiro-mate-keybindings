@@ -43,6 +43,16 @@
   ctrl + alt + i            Kiro ISO Builder
   ctrl + alt + m            Mintstick (ISO writer)
   super + ctrl + shift + a  AI agent (claude)
+  super + KP_Enter          Terminal
+  super + shift + KP_Enter  File manager
+  F12                       Terminal
+  ctrl + alt + q            Alacritty Tweak Tool
+  ctrl + alt + w            Fastfetch Tweak Tool
+  ctrl + alt + comma        Mintstick (ISO writer)
+  super + shift + Escape    Kill a window (xkill)
+  ctrl + Print              Screenshot (xfce4-screenshooter)
+  ctrl + shift + Print      Screenshot (gnome-screenshot)
+  super + ctrl + Print      Screenshot (flameshot)
 
 ── 2. Window Management ─────────────────────────────────────────────────────
   super + q                 Close window
@@ -58,10 +68,17 @@
   alt + p                   Variety previous wallpaper
   alt + f                   Variety favorite wallpaper
   alt + t                   Variety trash wallpaper
+  super + v                 Pavucontrol
+  alt + Left                Variety previous wallpaper
+  alt + Right               Variety next wallpaper
+  alt + Up                  Variety pause / resume
+  alt + Down                Variety resume
+  super + ctrl + space      Variety wallpaper selector
 
 ── 8. System & Session ──────────────────────────────────────────────────────
   super + ctrl + l          Lock screen
   super + x                 Logout menu
+  ctrl + alt + k            Logout menu
   super + ctrl + s          Show keybindings
   super + k                 Show keybindings
 
