@@ -56,6 +56,8 @@
   super + alt + f           Variety favorite wallpaper
   alt + n                   Variety next wallpaper
   alt + p                   Variety previous wallpaper
+  alt + f                   Variety favorite wallpaper
+  alt + t                   Variety trash wallpaper
 
 ── 8. System & Session ──────────────────────────────────────────────────────
   super + ctrl + l          Lock screen

@@ -2,6 +2,18 @@
 
 All notable changes to **kiro-mate-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.09
+
+### What Changed
+- **alt + f / alt + t: favourite / trash wallpaper**, as on ohmychadwm (Erik). Before, alt + f and alt + t were
+  left unbound for app File/Tools menus. That was Claude's own call, never Erik's, and ohmychadwm and XFCE bind both.
+
+### Technical Details
+- Two rows added to `generate-keys.py` after alt + n / alt + p; dconf file and both keybindings.txt regenerated.
+
+### Files Modified
+- generate-keys.py, etc/dconf/db/local.d/50-kiro-mate-keybindings, both keybindings.txt copies
+
 ## 2026.12.06
 
 ### What Changed

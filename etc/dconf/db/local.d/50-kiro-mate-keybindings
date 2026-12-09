@@ -228,21 +228,31 @@ action='variety -p'
 binding='<Alt>p'
 
 [org/mate/desktop/keybindings/kiro-46]
+name='Kiro: Variety favorite wallpaper'
+action='variety -f'
+binding='<Alt>f'
+
+[org/mate/desktop/keybindings/kiro-47]
+name='Kiro: Variety trash wallpaper'
+action='variety -t'
+binding='<Alt>t'
+
+[org/mate/desktop/keybindings/kiro-48]
 name='Kiro: Lock screen'
 action='mate-screensaver-command -l'
 binding='<Mod4><Primary>l'
 
-[org/mate/desktop/keybindings/kiro-47]
+[org/mate/desktop/keybindings/kiro-49]
 name='Kiro: Logout menu'
 action='archlinux-logout'
 binding='<Mod4>x'
 
-[org/mate/desktop/keybindings/kiro-48]
+[org/mate/desktop/keybindings/kiro-50]
 name='Kiro: Show keybindings'
 action='kiro-keybindings'
 binding='<Mod4><Primary>s'
 
-[org/mate/desktop/keybindings/kiro-49]
+[org/mate/desktop/keybindings/kiro-51]
 name='Kiro: Show keybindings'
 action='kiro-keybindings'
 binding='<Mod4>k'
