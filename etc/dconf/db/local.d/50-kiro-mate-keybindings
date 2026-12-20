@@ -341,3 +341,8 @@ binding='<Mod4><Primary>s'
 name='Kiro: Show keybindings'
 action='kiro-keybindings'
 binding='<Mod4>k'
+
+[org/mate/desktop/keybindings/kiro-69]
+name='Kiro: Gaming Tweak Tool'
+action='gaming-tweak-tool'
+binding='<Mod4><Primary><Shift>g'

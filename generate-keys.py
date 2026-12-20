@@ -79,6 +79,8 @@ KEYS = [
     (8, "Logout menu", "archlinux-logout", "<Primary><Alt>k"),
     (8, "Show keybindings", "kiro-keybindings", "<Super><Primary>s"),
     (8, "Show keybindings", "kiro-keybindings", "<Super>k"),
+    # the same key on every Kiro desktop (Erik, 2026-12-20); opens Premium when installed
+    (1, "Gaming Tweak Tool", "gaming-tweak-tool", "<Super><Primary><Shift>g"),
 ]
 BASE = "/org/mate/desktop/keybindings/"
 SECTIONS = {1: "1. Applications & Launchers", 2: "2. Window Management", 6: "6. Multimedia & Hardware",

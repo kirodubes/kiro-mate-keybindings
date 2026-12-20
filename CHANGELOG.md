@@ -2,6 +2,17 @@
 
 All notable changes to **kiro-mate-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.20
+
+### What Changed
+- **Super+Ctrl+Shift+G opens Gaming Tweak Tool**, the same key as on every other Kiro desktop (new last entry in generate-keys.py, outputs regenerated).
+
+### Technical Details
+- One new last entry in ; generated key files and keybindings.txt regenerated.
+
+### Files Modified
+-  and its generated outputs
+
 ## 2026.12.09
 
 ### What Changed
