@@ -11,6 +11,7 @@ is the master), added where MATE leaves them free.
 | `/usr/bin/kiro-mate-keys-regrab` + `/etc/xdg/autostart/kiro-mate-keys-regrab.desktop` | makes the keys work on AZERTY keyboards (see below) |
 | `/etc/skel/.config/mate/keybindings.txt` | the key sheet for new users |
 | `/usr/share/kiro-mate-keybindings/keybindings.txt` | the same sheet, for users who already exist |
+| `/etc/xdg/autostart/kiro-mate-new-keys.desktop` + `/usr/share/kiro-mate-keybindings/kiro-new-keys.py` | at login, adds keys that are new in an update to a user's key sheet |
 
 Highlights: `super + Return` / `ctrl + alt + t` terminal (alacritty), `super + q` close window, `super + shift + f` file manager, `ctrl + alt + v/f/b/c/o` browsers,
 `ctrl + alt + e` ArchLinux Tweak Tool, `alt + n` / `super + alt + n` next wallpaper, `super + ctrl + l` lock, `super + x` logout
@@ -29,6 +30,10 @@ the shortcuts then. Letters that sit elsewhere on AZERTY (a, q, z, w, m) would d
 helper re-applies the layout and lets MATE grab the shortcuts again, once per login. It stores nothing in your
 settings and fixes your own MATE shortcuts on those letters too.
 
+The key sheet in `~/.config/mate/keybindings.txt` is copied from skel when the user is made, so keys added in
+a later update would be missing from it (and from the Super + Ctrl + S overview). A small script that runs at
+login adds the lines of new keys to it.
+
 ## Install
 
 ```bash
@@ -39,7 +44,8 @@ ArchLinux Tweak Tool installs it with the MATE desktop.
 
 ## Changing the keys
 
-Edit the list in `generate-keys.py` and run `python3 generate-keys.py` from the repo root: it writes the dconf file
+Edit the list in `generate-keys.py` and run `python3 generate-keys.py` from the repo root: it writes `keys.list` (for
+the login script), the dconf file
 and both `keybindings.txt` copies, and stops on a duplicate key.
 
 <!-- KIRO-FUNDING-FOOTER:START — managed by Kiro-HQ/cascade-readme-footer.sh -->

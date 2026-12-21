@@ -2,6 +2,27 @@
 
 All notable changes to **kiro-mate-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.21
+
+### What Changed
+- **New keys now show in the keybindings overview (Super+Ctrl+S) for existing users.** It reads the user's
+  `~/.config/mate/keybindings.txt`, copied
+  from skel when the user was made. A login script now adds keys that are new since the last login to that sheet.
+
+### Technical Details
+- `kiro-new-keys.py`, started by `/etc/xdg/autostart/kiro-mate-new-keys.desktop`: the same code as in
+  kiro-cinnamon-keybindings, with this package's paths at the top.
+  MATE lists every key folder itself, so no list to fix: the script only adds missing sheet lines (first run: all
+  of them; later runs: keys new since the last login). Each line goes at the end of its own section.
+- `generate-keys.py` also writes `usr/share/kiro-mate-keybindings/keys.list` (id, section header, sheet line).
+- Tested on riker with a copy of the script: an old sheet (before Super+Ctrl+Shift+G) and a sheet without
+  every line outside section 1 both came out equal to the shipped sheet.
+
+### Files Modified
+- `generate-keys.py`, `README.md`, `CLAUDE.md`, `CHANGELOG.md`
+- New: `usr/share/kiro-mate-keybindings/kiro-new-keys.py`, `usr/share/kiro-mate-keybindings/keys.list`,
+  `etc/xdg/autostart/kiro-mate-new-keys.desktop`
+
 ## 2026.12.20
 
 ### What Changed

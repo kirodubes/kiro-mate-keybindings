@@ -1,0 +1,69 @@
+kiro-01	── 1.	  super + Return            Terminal
+kiro-02	── 1.	  super + t                 Terminal
+kiro-03	── 1.	  ctrl + alt + Return       Terminal
+kiro-04	── 1.	  ctrl + alt + t            Terminal
+kiro-05	── 1.	  super + shift + Return    File manager
+kiro-06	── 1.	  super + shift + f         File manager
+kiro-07	── 1.	  super + F8                File manager
+kiro-08	── 1.	  super + shift + b         Browser (Vivaldi)
+kiro-09	── 1.	  super + shift + n         Editor (VS Code)
+kiro-10	── 1.	  super + e                 Editor (VS Code)
+kiro-11	── 1.	  super + F1                Browser (Vivaldi)
+kiro-12	── 1.	  super + F2                Editor (VS Code)
+kiro-13	── 1.	  super + shift + m         Spotify
+kiro-14	── 1.	  super + F10               Spotify
+kiro-15	── 1.	  super + F3                Inkscape
+kiro-16	── 1.	  super + F4                GIMP
+kiro-17	── 1.	  super + F5                Meld
+kiro-18	── 1.	  super + F6                VLC
+kiro-19	── 1.	  super + F7                VirtualBox
+kiro-20	── 1.	  super + F9                Virt-manager
+kiro-21	── 1.	  ctrl + alt + v            Vivaldi
+kiro-22	── 1.	  ctrl + alt + f            Firefox
+kiro-23	── 1.	  ctrl + alt + b            Brave
+kiro-24	── 1.	  ctrl + alt + c            Chromium
+kiro-25	── 1.	  ctrl + alt + g            Chromium
+kiro-26	── 1.	  ctrl + alt + o            Opera
+kiro-27	── 1.	  ctrl + alt + End          btop (system monitor)
+kiro-28	── 1.	  ctrl + shift + Escape     Task manager
+kiro-29	── 1.	  ctrl + alt + e            ArchLinux Tweak Tool
+kiro-30	── 1.	  ctrl + alt + a            Alacritty Tweak Tool
+kiro-31	── 1.	  ctrl + alt + s            Fish Tweak Tool
+kiro-32	── 1.	  ctrl + alt + z            Fastfetch Tweak Tool
+kiro-33	── 1.	  ctrl + alt + p            Pamac
+kiro-34	── 1.	  ctrl + alt + i            Kiro ISO Builder
+kiro-35	── 1.	  ctrl + alt + m            Mintstick (ISO writer)
+kiro-36	── 1.	  super + ctrl + shift + a  AI agent (claude)
+kiro-37	── 1.	  super + KP_Enter          Terminal
+kiro-38	── 1.	  super + shift + KP_Enter  File manager
+kiro-39	── 1.	  F12                       Terminal
+kiro-40	── 1.	  ctrl + alt + q            Alacritty Tweak Tool
+kiro-41	── 1.	  ctrl + alt + w            Fastfetch Tweak Tool
+kiro-42	── 1.	  ctrl + alt + comma        Mintstick (ISO writer)
+kiro-43	── 1.	  super + shift + Escape    Kill a window (xkill)
+kiro-44	── 1.	  ctrl + Print              Screenshot (xfce4-screenshooter)
+kiro-45	── 1.	  ctrl + shift + Print      Screenshot (gnome-screenshot)
+kiro-46	── 1.	  super + ctrl + Print      Screenshot (flameshot)
+kiro-47	── 2.	  super + q                 Close window
+kiro-48	── 2.	  super + shift + q         Close window
+kiro-49	── 6.	  ctrl + alt + u            Pavucontrol
+kiro-50	── 6.	  super + ctrl + a          Pavucontrol
+kiro-51	── 6.	  super + alt + n           Variety next wallpaper
+kiro-52	── 6.	  super + alt + p           Variety previous wallpaper
+kiro-53	── 6.	  super + alt + f           Variety favorite wallpaper
+kiro-54	── 6.	  alt + n                   Variety next wallpaper
+kiro-55	── 6.	  alt + p                   Variety previous wallpaper
+kiro-56	── 6.	  alt + f                   Variety favorite wallpaper
+kiro-57	── 6.	  alt + t                   Variety trash wallpaper
+kiro-58	── 6.	  super + v                 Pavucontrol
+kiro-59	── 6.	  alt + Left                Variety previous wallpaper
+kiro-60	── 6.	  alt + Right               Variety next wallpaper
+kiro-61	── 6.	  alt + Up                  Variety pause / resume
+kiro-62	── 6.	  alt + Down                Variety resume
+kiro-63	── 6.	  super + ctrl + space      Variety wallpaper selector
+kiro-64	── 8.	  super + ctrl + l          Lock screen
+kiro-65	── 8.	  super + x                 Logout menu
+kiro-66	── 8.	  ctrl + alt + k            Logout menu
+kiro-67	── 8.	  super + ctrl + s          Show keybindings
+kiro-68	── 8.	  super + k                 Show keybindings
+kiro-69	── 1.	  super + ctrl + shift + g  Gaming Tweak Tool

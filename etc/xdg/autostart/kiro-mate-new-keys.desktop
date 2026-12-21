@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro new MATE keys
+Comment=Adds Kiro shortcuts that are new since the last login to your own key list and key sheet
+Exec=python3 /usr/share/kiro-mate-keybindings/kiro-new-keys.py
+OnlyShowIn=MATE;
+NoDisplay=true

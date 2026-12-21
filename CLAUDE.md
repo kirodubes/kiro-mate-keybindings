@@ -9,6 +9,10 @@ The Kiro keys for MATE (X11, marco). User-facing description: [README.md](./READ
 - Shipped as system dconf defaults: `/etc/dconf/db/local.d/50-kiro-mate-keybindings` (Kiro's dconf profile has
   `system-db:local`; pacman's dconf-update.hook compiles).
 
+- **New keys after an update** (`kiro-new-keys.py`, autostart, every login; the same code in the Cinnamon, Budgie,
+  GNOME and MATE packages, only the constants at the top differ): puts missing lines into `~/.config/mate/keybindings.txt` (the overview app reads that copy first).
+  State in `~/.local/state/kiro-mate-keybindings/seen`. Its data, `keys.list`, comes from `generate-keys.py`.
+
 ## Do not change
 - **`kiro-mate-keys-regrab` is needed on AZERTY.** X's core key map is QWERTY at login until the first key press;
   mate-settings-daemon grabs then and never again. The helper runs `setxkbmap` (no arguments) first, then rewrites the
