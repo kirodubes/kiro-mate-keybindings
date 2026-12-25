@@ -2,6 +2,21 @@
 
 All notable changes to **kiro-mate-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.25
+
+### What Changed
+- **File manager, task manager and screenshot keys open MATE's own programs** (Caja, MATE System Monitor, MATE Screenshot). They called Thunar
+  and two XFCE tools, which a system with only MATE does not have, so the keys did nothing there.
+
+### Technical Details
+- `generate-keys.py`: `thunar` → `caja`, `xfce4-taskmanager` → `mate-system-monitor`, `xfce4-screenshooter` → `mate-screenshot -i`; outputs
+  regenerated. Ctrl+Shift+Print keeps gnome-screenshot, which every Kiro ISO has.
+- Tested in a VM by real key presses, after a logout and a login.
+
+### Files Modified
+- `generate-keys.py`, `CHANGELOG.md`, `etc/dconf/db/local.d/50-kiro-mate-keybindings`, `etc/skel/.config/mate/keybindings.txt`,
+  `usr/share/kiro-mate-keybindings/keybindings.txt`, `usr/share/kiro-mate-keybindings/keys.list`
+
 ## 2026.12.21
 
 ### What Changed
