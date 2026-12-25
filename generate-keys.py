@@ -5,6 +5,10 @@ Run from the repo root: python3 generate-keys.py
 import sys
 
 LOCK = "mate-screensaver-command -l"
+# plain `caja` opens no window: caja already runs, it draws the desktop. It needs a folder.
+FILES = 'sh -c "exec caja ~"'
+# without the Kiro tools (installer, Extras page) MATE's own logout window
+LOGOUT = 'sh -c "command -v archlinux-logout >/dev/null && exec archlinux-logout; exec mate-session-save --logout-dialog"'
 CLOSE = 'sh -c "sleep 0.3; xdotool key --clearmodifiers alt+F4"'
 # section, label, command, binding
 KEYS = [
@@ -12,9 +16,9 @@ KEYS = [
     (1, "Terminal", "alacritty", "<Super>t"),
     (1, "Terminal", "alacritty", "<Primary><Alt>Return"),
     (1, "Terminal", "alacritty", "<Primary><Alt>t"),
-    (1, "File manager", "caja", "<Super><Shift>Return"),
-    (1, "File manager", "caja", "<Super><Shift>f"),
-    (1, "File manager", "caja", "<Super>F8"),
+    (1, "File manager", FILES, "<Super><Shift>Return"),
+    (1, "File manager", FILES, "<Super><Shift>f"),
+    (1, "File manager", FILES, "<Super>F8"),
     (1, "Browser (Vivaldi)", "vivaldi-stable", "<Super><Shift>b"),
     (1, "Editor (VS Code)", "code", "<Super><Shift>n"),
     (1, "Editor (VS Code)", "code", "<Super>e"),
@@ -45,7 +49,7 @@ KEYS = [
     (1, "Mintstick (ISO writer)", "mintstick -m iso", "<Primary><Alt>m"),
     (1, "AI agent (claude)", "alacritty -e claude", "<Super><Primary><Shift>a"),
     (1, "Terminal", "alacritty", "<Super>KP_Enter"),
-    (1, "File manager", "caja", "<Super><Shift>KP_Enter"),
+    (1, "File manager", FILES, "<Super><Shift>KP_Enter"),
     (1, "Terminal", "alacritty", "F12"),
     (1, "Alacritty Tweak Tool", "alacritty-tweak-tool", "<Primary><Alt>q"),
     (1, "Fastfetch Tweak Tool", "fastfetch-tweak-tool", "<Primary><Alt>w"),
@@ -75,8 +79,8 @@ KEYS = [
     (6, "Variety resume", "variety --resume", "<Alt>Down"),
     (6, "Variety wallpaper selector", "variety --selector", "<Super><Primary>space"),
     (8, "Lock screen", LOCK, "<Super><Primary>l"),
-    (8, "Logout menu", "archlinux-logout", "<Super>x"),
-    (8, "Logout menu", "archlinux-logout", "<Primary><Alt>k"),
+    (8, "Logout menu", LOGOUT, "<Super>x"),
+    (8, "Logout menu", LOGOUT, "<Primary><Alt>k"),
     (8, "Show keybindings", "kiro-keybindings", "<Super><Primary>s"),
     (8, "Show keybindings", "kiro-keybindings", "<Super>k"),
     # the same key on every Kiro desktop (Erik, 2026-12-20); opens Premium when installed

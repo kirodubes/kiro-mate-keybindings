@@ -8,10 +8,15 @@ All notable changes to **kiro-mate-keybindings** are documented here. Dates are 
 - **File manager, task manager and screenshot keys open MATE's own programs** (Caja, MATE System Monitor, MATE Screenshot). They called Thunar
   and two XFCE tools, which a system with only MATE does not have, so the keys did nothing there.
 
+- **The file manager keys really open a window** (Super+Shift+Return, Super+Shift+F, Super+F8, Super+Shift+keypad Enter). In 26.12-09 they started Caja
+  without a folder, which shows nothing, because Caja already runs to draw the desktop.
+- **Super+X and Ctrl+Alt+K open MATE's own logout window when ArchLinux Logout is not installed.** They showed an error window.
+
 ### Technical Details
+- `caja ~` through `sh -c`; the logout keys look for `archlinux-logout` first. Tested in a VM by real key presses, counting the windows that open.
 - `generate-keys.py`: `thunar` → `caja`, `xfce4-taskmanager` → `mate-system-monitor`, `xfce4-screenshooter` → `mate-screenshot -i`; outputs
   regenerated. Ctrl+Shift+Print keeps gnome-screenshot, which every Kiro ISO has.
-- Tested in a VM by real key presses, after a logout and a login.
+- 26.12-09 was only checked for running programs, not for a window: that is how the file manager keys slipped through.
 
 ### Files Modified
 - `generate-keys.py`, `CHANGELOG.md`, `etc/dconf/db/local.d/50-kiro-mate-keybindings`, `etc/skel/.config/mate/keybindings.txt`,

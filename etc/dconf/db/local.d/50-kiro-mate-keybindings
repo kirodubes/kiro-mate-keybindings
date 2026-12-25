@@ -24,17 +24,17 @@ binding='<Primary><Alt>t'
 
 [org/mate/desktop/keybindings/kiro-05]
 name='Kiro: File manager'
-action='caja'
+action='sh -c "exec caja ~"'
 binding='<Mod4><Shift>Return'
 
 [org/mate/desktop/keybindings/kiro-06]
 name='Kiro: File manager'
-action='caja'
+action='sh -c "exec caja ~"'
 binding='<Mod4><Shift>f'
 
 [org/mate/desktop/keybindings/kiro-07]
 name='Kiro: File manager'
-action='caja'
+action='sh -c "exec caja ~"'
 binding='<Mod4>F8'
 
 [org/mate/desktop/keybindings/kiro-08]
@@ -189,7 +189,7 @@ binding='<Mod4>KP_Enter'
 
 [org/mate/desktop/keybindings/kiro-38]
 name='Kiro: File manager'
-action='caja'
+action='sh -c "exec caja ~"'
 binding='<Mod4><Shift>KP_Enter'
 
 [org/mate/desktop/keybindings/kiro-39]
@@ -324,12 +324,12 @@ binding='<Mod4><Primary>l'
 
 [org/mate/desktop/keybindings/kiro-65]
 name='Kiro: Logout menu'
-action='archlinux-logout'
+action='sh -c "command -v archlinux-logout >/dev/null && exec archlinux-logout; exec mate-session-save --logout-dialog"'
 binding='<Mod4>x'
 
 [org/mate/desktop/keybindings/kiro-66]
 name='Kiro: Logout menu'
-action='archlinux-logout'
+action='sh -c "command -v archlinux-logout >/dev/null && exec archlinux-logout; exec mate-session-save --logout-dialog"'
 binding='<Primary><Alt>k'
 
 [org/mate/desktop/keybindings/kiro-67]
