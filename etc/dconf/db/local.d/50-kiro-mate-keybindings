@@ -346,3 +346,8 @@ binding='<Mod4>k'
 name='Kiro: Gaming Tweak Tool'
 action='gaming-tweak-tool'
 binding='<Mod4><Primary><Shift>g'
+
+[org/mate/desktop/keybindings/kiro-70]
+name='Kiro: Virtual Machine Tweak Tool'
+action='virtual-machine-tweak-tool'
+binding='<Mod4><Primary><Shift>v'
